@@ -1,0 +1,10 @@
+[
+  {
+    "id": 2,
+    "profesionalNombre": "Dra. Lopez",
+    "especialidad": "Nutrición",
+    "fecha": "2025-06-15",
+    "hora": "14:30",
+    "estado": "Pendiente"
+  }
+]
